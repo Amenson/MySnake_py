@@ -80,10 +80,10 @@ remise_totale = remise_age + remise_membre
 
 prix_final = prix_original * (1 - remise_totale / 100)
 
-print(f"Prix original: {prix_original}€")
+print(f"Prix original: {prix_original}CFA")
 print(f"Âge client: {age_client} ans")
 print(f"Membre: {est_membre}")
 print(f"Remise âge: {remise_age}%")
 print(f"Remise membre: {remise_membre}%")
 print(f"Remise totale: {remise_totale}%")
-print(f"Prix final: {prix_final}€")
+print(f"Prix final: {prix_final}CFA")
